@@ -17,3 +17,17 @@ font-family: 'Inter', sans-serif;
 .hero p {
     margin: 2%;
 }
+
+.form-message {
+  margin-top: 10px;
+  font-weight: bold;
+  display: none;
+}
+
+.form-message.success {
+  color: #22c55e;
+}
+
+.form-message.error {
+  color: #ef4444;
+}

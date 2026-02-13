@@ -39,7 +39,38 @@
         <a href="https://www.linkedin.com/in/pedro-lacerda-aa76a8282/">Linkedin</a>
         <a href="https://mail.google.com/mail/?view=cm&to=phsouzalacerda@gmail.com
 " target="_blank">phsouzalacerda@gmail.com</a>
-        <form class="contact-form" action="https://formspree.io/f/mwvlnwgj" method="post"></form>
+
+        <form 
+            id="contactForm"
+            action="https://formspree.io/f/mwvlnwgj"
+            method="POST"
+            >
+
+            <input 
+                type="text" 
+                name="name" 
+                placeholder="Nome"
+                required
+            >
+
+            <input 
+                type="email" 
+                name="email" 
+                placeholder="Email"
+                required
+            >
+
+            <textarea 
+                name="message" 
+                placeholder="Mensagem"
+                required
+            ></textarea>
+
+            <button type="submit">Enviar mensagem</button>
+
+            <p id="formMessage" class="form-message"></p>
+
+        </form>
     </div>
 
     <div id="footer">
